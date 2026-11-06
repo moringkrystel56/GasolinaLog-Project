@@ -1,6 +1,6 @@
 # GasolinaLog: Gas Station Shift Sales
 
-**Developer:** Krystel Jean Moring (BSIT-3A) · **Users:** Station manager, Pump attendant
+**Developer:** Krystel Jean Moring (BSIT-3A) · **Users:** Station manager, Pump attendant  
 **Final pull request deadline:** Friday, December 4
 
 ---
@@ -23,7 +23,7 @@ To develop a shift sales system that computes liters sold and expected cash from
 - Key feature: liters sold per pump from opening and closing readings, expected sales, and the variance against cash remitted per shift
 - Search or filter on the main list, with pagination once records pass 20
 
-**Main CRUD resources (minimum):** Pumps, Shifts, Meter readings
+**Main CRUD resources (minimum):** Pumps, Shifts, Meter readings  
 **Key feature beyond CRUD:** Liters sold per pump from opening and closing readings, expected sales, and the variance against cash remitted per shift
 
 ## Who can do what
