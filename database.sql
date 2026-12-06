@@ -6,11 +6,16 @@
 -- ==========================================
 
 -- Remove old tables first (for safe re-importing)
+
+SET FOREIGN_KEY_CHECKS = 0;
+
 DROP TABLE IF EXISTS notes;
 DROP TABLE IF EXISTS meter_readings;
 DROP TABLE IF EXISTS shifts;
 DROP TABLE IF EXISTS pumps;
 DROP TABLE IF EXISTS users;
+
+SET FOREIGN_KEY_CHECKS = 1;
 
 -- ==========================================
 -- 1. USERS TABLE
@@ -122,7 +127,7 @@ VALUES
  'approved', 1300.00, 1300.00, 0.00),
 
 (2, 2, '2026-11-27', '14:00:00', '22:00:00',
- 'pending', 1200.00, 1300.00, 100.00);
+ 'pending', 1200.00, 1300.00, -100.00);
 
 -- ==========================================
 -- SAMPLE METER READINGS
