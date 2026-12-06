@@ -94,15 +94,15 @@ INSERT INTO users
 (id, full_name, username, password_hash, role)
 VALUES
 (1, 'Station Manager', 'manager',
- '$2y$10$92IXUNpkjO0rQOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2uheWG/igi.',
+ '$2y$10$CClveVK4RyWblh3CE1434eLFxdYgv54jTInqExb8lVSHK5QPjugme',
  'manager'),
 
 (2, 'Juan Dela Cruz', 'attendant1',
- '$2y$10$92IXUNpkjO0rQOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2uheWG/igi.',
+ '$2y$10$CClveVK4RyWblh3CE1434eLFxdYgv54jTInqExb8lVSHK5QPjugme',
  'attendant'),
 
 (3, 'Maria Santos', 'attendant2',
- '$2y$10$92IXUNpkjO0rQOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2uheWG/igi.',
+ '$2y$10$CClveVK4RyWblh3CE1434eLFxdYgv54jTInqExb8lVSHK5QPjugme',
  'attendant');
 
 -- ==========================================
