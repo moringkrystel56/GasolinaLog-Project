@@ -1,0 +1,8 @@
+﻿{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://3a-moring-dev.aws-deployhost.online/api/$1"
+    }
+  ]
+}

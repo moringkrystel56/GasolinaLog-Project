@@ -421,6 +421,91 @@ export default function App() {
               {loggingIn ? 'Signing in...' : 'Sign In'}
             </button>
           </form>
+
+          <div
+            style={{
+              marginTop: '24px',
+              padding: '18px',
+              border: '1px solid #dbe3ea',
+              borderRadius: '12px',
+              backgroundColor: '#f8fafc',
+            }}
+          >
+            <h3 style={{ margin: '0 0 6px', color: '#0d3b66' }}>
+              Demo Login Accounts
+            </h3>
+            <p style={{ margin: '0 0 14px', color: '#64748b', fontSize: '13px' }}>
+              Select an account below to fill in the login details.
+            </p>
+
+            <div style={{ display: 'grid', gap: '10px' }}>
+              <button
+                type="button"
+                onClick={() => {
+                  setUsername('manager')
+                  setPassword('12345')
+                  setError('')
+                }}
+                style={{
+                  padding: '12px',
+                  textAlign: 'left',
+                  backgroundColor: '#ffffff',
+                  color: '#0d3b66',
+                  border: '1px solid #cbd5e1',
+                  borderRadius: '8px',
+                  cursor: 'pointer',
+                }}
+              >
+                <strong>Station Manager</strong>
+                <br />
+                <span style={{ fontSize: '13px' }}>Username: manager | Password: 12345</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => {
+                  setUsername('attendant1')
+                  setPassword('12345')
+                  setError('')
+                }}
+                style={{
+                  padding: '12px',
+                  textAlign: 'left',
+                  backgroundColor: '#ffffff',
+                  color: '#0d3b66',
+                  border: '1px solid #cbd5e1',
+                  borderRadius: '8px',
+                  cursor: 'pointer',
+                }}
+              >
+                <strong>Pump Attendant 1</strong>
+                <br />
+                <span style={{ fontSize: '13px' }}>Username: attendant1 | Password: 12345</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => {
+                  setUsername('attendant2')
+                  setPassword('12345')
+                  setError('')
+                }}
+                style={{
+                  padding: '12px',
+                  textAlign: 'left',
+                  backgroundColor: '#ffffff',
+                  color: '#0d3b66',
+                  border: '1px solid #cbd5e1',
+                  borderRadius: '8px',
+                  cursor: 'pointer',
+                }}
+              >
+                <strong>Pump Attendant 2</strong>
+                <br />
+                <span style={{ fontSize: '13px' }}>Username: attendant2 | Password: 12345</span>
+              </button>
+            </div>
+          </div>
         </section>
       </main>
     )
