@@ -3,7 +3,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://3a-moring.aws-deployhost.online/api/:path*"
+      "destination": "https://3a-moring-dev.aws-deployhost.online/api/:path*"
     }
   ]
 }
